@@ -15,7 +15,15 @@ ruff format --check .
 
 Alternatively install `python -m pip install '.[neural,figures,dev]'`. The PyTorch test checks a directional derivative and ridge parity on random tensors. It skips explicitly without PyTorch. The CPU smoke test uses synthetic masks and geometries. Use one BLAS thread for comparisons. The workflow is manual only.
 
-[Public API](../spatial/api.py) inputs are east/north kilometres, elevation metres and temperatures on a 0.1 °C grid with NaN for missing slots. Use separate sessions or distinct tags for different profiles. The synthetic example uses fixed study scales and levels with artificial inputs. It does not fit anything. Short requests use the full projection shape to stabilize rounding. Prefix identity concerns payload bytes for a fixed snapshot, mask, profile and arithmetic path.
+### Packet contract
+
+The [public API](../spatial/api.py) accepts nonempty real coordinate rows (east km, north km, elevation m). The magnitude limit of 1,000,000 per coordinate is a numerical guard, not a geographic validation. Use integer or float64 inputs on the exact tenths grid from −50 to 55 °C inclusive. NaN marks a missing station. At least one value must be present. Reject infinities, complex values and off-grid temperatures. Predictions are estimates and are not clipped to the input range.
+
+RC2 assigns two high bits of the little-endian 16-bit identifier to the family. Fourier uses 01 (default wire bytes `00 40`), Lloyd uses 10 (`00 80`). Both constructors accept a local integer `tag` from 0 to 16383, default 0. The remaining two family patterns are reserved. Both front ends reject the old default `00 00`. RC1 custom identifiers could overlap RC2, so do not mix versions. The frozen low-level reference functions assume validated inputs and historical framing. The new header leaves all bytes after the ID unchanged.
+
+Assign a distinct tag within each family whenever geometry, slot order, calibration or decoding rules change. Both ends must agree on this registry. A reused tag cannot detect mismatched tables. IDs provide neither authentication nor corruption detection. The bit-plane helper has separate framing and must not be passed to the packet decoder.
+
+Fourier accepts only 9, 12, 16 and 24 bytes, a nonempty mask with zero padding, and signed codes from −127 to 127. Ending exactly at a valid prefix is indistinguishable from deliberate truncation. For a required final budget, check the length separately. Lloyd accepts exactly 24 bytes, a nonempty mask, an in-range reference and zero codes in absent slots. All eight codes are valid for present slots. Short Fourier requests use the full projection shape to stabilize rounding. Prefix identity concerns a fixed snapshot, mask, profile and arithmetic path.
 
 ## 2. Aggregate verification
 

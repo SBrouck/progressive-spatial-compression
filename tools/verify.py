@@ -116,6 +116,10 @@ def main():
         streams["fourier"]["mae"],
         [d["D"]["scores"][f"fourier/i8/{k}"]["mae"] for k in profiles["levels"]],
     )
+    for numbers in (streams["fourier"]["bytes"], streams["independent"]["bytes"]):
+        require(f"{numbers[-1]} bytes" in doc, numbers)
+    for count in (len(profiles["scale"]["fourier"]), len(profiles["direct"]["40"]["levels"])):
+        require(f"{24 + 4 * count} bytes" in doc, "installed metadata")
     print(
         "README table, cost, rank and byte checks passed. Development intervals are stored only."
     )

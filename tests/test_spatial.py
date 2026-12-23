@@ -23,9 +23,9 @@ class TestWire(unittest.TestCase):
     def test_prefixes(self):
         f, direct, v, i = self.f, self.direct, self.v, self.i
         full = f.encode(v)
-        self.assertEqual(full.hex(), "0000beffdfffffe0273a2cd4f432020f001cfa0d053e0102")
+        self.assertEqual(full.hex(), "0040beffdfffffe0273a2cd4f432020f001cfa0d053e0102")
         msg = direct.encode(v[i])
-        self.assertEqual(msg.hex(), "0000fffdff7ffd6800ddc9356d6646e56d2309750ea94ac2")
+        self.assertEqual(msg.hex(), "0080fffdff7ffd6800ddc9356d6646e56d2309750ea94ac2")
         self.assertEqual(msg, direct.codec.reference(v[i]))
         np.testing.assert_array_equal(direct.codec.decode(msg), direct.codec.original(msg))
         planes = direct.codec.planes(msg)

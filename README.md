@@ -23,7 +23,29 @@ python -m tools.verify
 python -m unittest discover -s tests -v
 ```
 
-[The example](demo.py) builds synthetic stations and temperatures, uses the supplied calibration tables and checks byte-for-byte prefixes before decoding three previously unseen locations. Its errors illustrate the API only. [Installation and reproduction](docs/reproduction.md) covers the optional gradient test, CPU benchmark and figure build.
+The [demo](demo.py) generates synthetic stations and temperatures. The [installed scales](results/profiles.json) were fitted in 2016. Encode once, then supply the query at the receiver.
+
+```python
+import json
+from pathlib import Path
+
+from demo import synthetic_snapshot
+from spatial import Fourier
+
+stations, values = synthetic_snapshot()
+scales = json.loads(Path("results/profiles.json").read_text())["scale"]["fourier"]
+codec = Fourier(stations, scales)
+packet = codec.encode(values)
+assert len(packet) == 24
+
+query = [[12, 45, 80]]  # East km, north km, elevation m
+for k, size in [(4, 12), (8, 16), (16, 24)]:
+    prefix = packet[:size]
+    assert prefix == codec.encode(values, k)
+    print(size, codec.decode(prefix, query)[0])
+```
+
+The demo exercises the API. `python -m tools.verify` checks saved aggregates and recomputes held-out intervals. [Full reproduction](docs/reproduction.md) requires the original observations and separate ingestion and training steps. Only the first two levels run here.
 
 ## What changes at equal rates?
 
@@ -40,12 +62,18 @@ Each nonempty 60 km cell × UTC week gets equal weight. All values are in °C. D
 
 ![Paired differences in error across four separate populations](figures/02-transfer.svg)
 
+![The last eight Fourier bytes increase error in Orne](figures/03-prefixes.svg)
+
 **More detail can hurt.** In Orne, extending the Fourier message from 16 to 24 bytes increased MAE from 0.92344 to 0.96671 °C. Every earlier byte stayed identical. Fourier also changed less under quantization than Lloyd, yet had higher physical error there.
 
 **Learning the last twelve functions did not help.** All five seeds of the 384-parameter joint model had higher MAE than Fourier on each of P, T and G. This comparison concerns one model and training protocol on a limited set of geometries.
 
-**Progression helps when a request grows.** Fourier answers at 9, 12, 16 and 24 cumulative bytes. Sending each coefficient payload again costs 37 bytes over four requests with shared metadata. Full deduplication removes that gap. Lloyd also supports progressive bit planes. On a fixed grid of 64 queries, one full local response took 6.666 µs for Fourier and 11.958 µs for optimized Lloyd at the median. Four Fourier responses took 22.667 µs. These are development CPU timings. Network transfer and physical sensor costs were not measured.
+## Engineering trade-offs
+
+- **Transmission.** Four successive Fourier responses cost 9, 12, 16 and 24 cumulative bytes. Resending each payload costs 37 bytes with shared metadata. Full deduplication removes that gap. Lloyd also supports progressive bit planes.
+- **Setup.** With geometry and decoder rules shared, the first packet plus scales costs 88 bytes for Fourier or 56 bytes with Lloyd levels. [Profile IDs](docs/reproduction.md) separate codec families within the existing header.
+- **Local CPU.** In the historical benchmark, a fixed batch of 64 queries took 6.666 µs for Fourier and 11.958 µs for optimized Lloyd at the median on development. Four Fourier responses took 22.667 µs. Network and physical acquisition costs were unmeasured.
 
 [Prefix curves, learned functions and CPU costs](docs/evidence.md) · [Protocol and limitations](docs/reproduction.md) · [Aggregate checks](tools/verify.py) · [Source and rights review](docs/rights.md)
 
-Source data from Météo-France, [hourly climatological observations](https://www.data.gouv.fr/datasets/donnees-climatologiques-de-base-horaires), archive updates 24–25 June 2026, Open Licence 2.0. Independent analysis of simultaneous interpolation. No station records or checkpoints are distributed. Code and content licensing is pending approval.
+Source data from Météo-France, [hourly climatological observations](https://www.data.gouv.fr/datasets/donnees-climatologiques-de-base-horaires), archive updates 24–25 June 2026, Open Licence 2.0. Independent analysis of simultaneous interpolation. No station records or checkpoints are distributed. See [data credit](docs/attribution.md) and [proposed licenses](docs/proposals/README.md). No project license has been granted.

@@ -14,11 +14,16 @@ def temperature(x: np.ndarray) -> np.ndarray:
     return 12 + 3 * np.sin(east / 90) + north / 85 - 0.006 * h
 
 
-def fixture():
+def synthetic_snapshot() -> tuple[np.ndarray, np.ndarray]:
     rng = np.random.default_rng(11)
     x = rng.uniform([-180, -140, 0], [150, 140, 270], (43, 3))
     v = temperature(x).round(1)
     v[[1, 7, 18]] = np.nan
+    return x, v
+
+
+def fixture():
+    x, v = synthetic_snapshot()
     idx = orders(x)["design"][:40]
     profiles = json.loads((Path(__file__).parent / "results/profiles.json").read_text())
     return (

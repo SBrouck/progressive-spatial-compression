@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "progressive-spatial-compression"
-version = "0.1.0rc1"
+version = "0.1.0rc2"
 description = "Query-independent spatial reconstruction at fixed message budgets"
 requires-python = ">=3.11"
 dependencies = ["numpy>=2,<3"]

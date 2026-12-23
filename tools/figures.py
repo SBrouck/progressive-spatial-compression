@@ -62,26 +62,82 @@ def grid(ax):
 
 
 def packet():
-    f = plate("Two ways to spend 24 bytes", 4.7)
-    a = f.add_axes([0.04, 0.025, 0.92, 0.84])
-    a.set(xlim=(0, 24), ylim=(0, 10))
-    a.axis("off")
-    a.text(
-        0,
-        9.55,
-        "Both ends know the station order, geometry and codec profile. The encoder has no query.",
+    f = plate("Two ways to spend 24 bytes", 5.85)
+    # Schematic only. The point pattern is independent of every study geometry.
+    flow = f.add_axes([0.04, 0.52, 0.92, 0.37])
+    flow.set(xlim=(0, 100), ylim=(0, 24))
+    flow.axis("off")
+    dots = np.array(
+        [
+            (1, 9),
+            (3, 15),
+            (4, 6),
+            (6, 11),
+            (7, 17),
+            (9, 8),
+            (10, 13),
+            (13, 5),
+            (14, 16),
+            (15, 10),
+            (17, 14),
+        ]
     )
+    for offset in (0, 61):
+        flow.scatter(
+            dots[:, 0] + offset,
+            dots[:, 1],
+            s=28,
+            facecolor="#d5e7ee",
+            edgecolor="#28566b",
+            linewidth=1,
+        )
+    flow.scatter(71, 10.5, marker="*", s=245, c="#131313", zorder=4)
+    for x, label in [
+        (9, "Observe"),
+        (39, "Encode and send"),
+        (70, "Query later"),
+        (92, "Reconstruct"),
+    ]:
+        flow.text(x, 21.5, label, ha="center", size=13)
+
+    def arrow(start, end):
+        flow.annotate(
+            "",
+            xy=end,
+            xytext=start,
+            arrowprops=dict(arrowstyle="-|>", color="black", lw=1, mutation_scale=12),
+        )
+
+    for y, label, c in [(15.5, "Fourier", blue), (7, "Lloyd", orange)]:
+        arrow((18.5, 11.25), (24, y))
+        flow.add_patch(Rectangle((24.4, y - 2.7), 15, 5.4, fc=c, ec="black", lw=0.7))
+        flow.text(31.9, y, label, ha="center", va="center", color="white", size=12)
+        flow.add_patch(Rectangle((39.4, y - 2.7), 13.5, 5.4, fc="white", ec="black", lw=0.7))
+        flow.text(46.15, y, "24 bytes", ha="center", va="center", size=11.5)
+        arrow((53.3, y), (60.5, 11.25))
+    arrow((79.5, 11.25), (85.5, 11.25))
+    flow.text(92, 11.25, "T(q)", ha="center", va="center", size=19)
+    for x, label in [
+        (9, "Synthetic sites"),
+        (39, "Choose one path"),
+        (70, "New location q"),
+        (92, "Estimate (°C)"),
+    ]:
+        flow.text(x, 0.6, label, ha="center", size=11)
+    a = f.add_axes([0.04, 0.02, 0.92, 0.45])
+    a.set(xlim=(0, 24), ylim=(0, 8))
+    a.axis("off")
     for y, c, title, pieces in [
         (
-            7.2,
+            6.1,
             blue,
-            "43 slots   |   Fourier projection   |   16 signed coefficients",
+            "Fourier   ·   43 slots   ·   16 signed coefficients",
             [(2, "ID  2"), (6, "Mask  6"), (16, "16 × 8 bits  =  16 bytes")],
         ),
         (
-            3.55,
+            2.64,
             orange,
-            "40 slots   |   Rounded mean   |   40 Lloyd deviation codes",
+            "Lloyd   ·   40 slots   ·   Rounded mean and 40 deviation codes",
             [(2, "ID  2"), (5, "Mask  5"), (2, "Ref  2"), (15, "40 × 3 bits  =  15 bytes")],
         ),
     ]:
@@ -116,11 +172,11 @@ def packet():
             if c == blue
             else "Shared levels  ·  Reference in tenths of a degree  ·  Decode with residual kriging",
         )
-    a.text(0, 1.43, "After transmission, the query arrives", size=14)
     a.text(
         0,
-        0.52,
-        "The receiver reuses the message to estimate temperature (°C) at each new location and elevation.",
+        0.35,
+        "Both ends share station order, geometry and codec settings. The encoder never sees q.",
+        size=11.5,
     )
     save(f, "01-packets")
 
@@ -204,16 +260,18 @@ def prefixes():
 
 
 def learned():
-    f = plate("What does a learned basis learn?", 5.55)
-    f.text(0.04, 0.81, "Three learned functions", size=14)
-    f.text(0.04, 0.751, "Seed 11 at 100 m elevation")
+    f = plate("What does a learned basis learn?", 6)
+    f.text(0.04, 0.835, "Illustrative fit · Seed 11 at 100 m elevation", size=12)
     for j, m in enumerate(field["grid"]):
-        a = f.add_axes([0.04 + 0.14 * j, 0.51, 0.132, 0.21])
+        a = f.add_axes([0.074 + 0.142 * j, 0.575, 0.128, 0.187])
         a.pcolormesh(np.array(m).reshape(32, 44), cmap="RdBu_r", vmin=-3, vmax=3)
         a.invert_yaxis()
-        a.axis("off")
-        a.set_title(f"f{j + 1}", y=-0.3, fontsize=11)
-    cb = f.add_axes([0.07, 0.36, 0.33, 0.029])
+        a.set(xticks=[], yticks=[])
+        if not j:
+            a.set_ylabel("North", fontsize=11)
+        a.set_title(f"f{j + 1}", fontsize=11, pad=4)
+    f.text(0.28, 0.537, "East", ha="center", fontsize=11)
+    cb = f.add_axes([0.092, 0.47, 0.36, 0.025])
     bar = mpl.colorbar.ColorbarBase(
         cb,
         cmap="RdBu_r",
@@ -223,10 +281,18 @@ def learned():
         ticks=[-3, 0, 3],
     )
     bar.solids.set_rasterized(False)
-    f.text(0.04, 0.224, "Effective rank of 12 columns", size=13)
+    f.text(0.04, 0.357, "Blue is negative. Red is positive.", size=11.5)
+    f.text(0.04, 0.303, "Values are unitless after affine removal", size=11.5)
+    f.text(0.04, 0.255, "and training RMS normalization.", size=11.5)
     r = list(field["rank"].values())
-    f.text(0.04, 0.155, f"{min(r):.2f} to {max(r):.2f} across five seeds", color=purple)
-    a = f.add_axes([0.57, 0.23, 0.39, 0.56])
+    f.text(
+        0.04,
+        0.16,
+        f"Effective rank of 12 columns: {min(r):.2f} to {max(r):.2f}",
+        color=purple,
+        size=11.5,
+    )
+    a = f.add_axes([0.59, 0.22, 0.37, 0.57])
     grid(a)
     for j, p in enumerate("PTG"):
         s = study[p]["scores"]
