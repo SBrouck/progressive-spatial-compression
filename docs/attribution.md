@@ -4,4 +4,4 @@ Source: Météo-France, [Données climatologiques de base horaires](https://www.
 
 [Open Licence 2.0 / Licence Ouverte 2.0](Etalab-2.0.txt) · [Official English text](https://github.com/etalab/licence-ouverte/blob/master/open-licence.md)
 
-Independent processing included quality filtering, geographic and temporal partitioning, profile calibration, spatial reconstruction and aggregation of errors. Météo-France has not endorsed this work. Keep this credit and the revision dates with redistributed results and figures. The source terms remain separate from the proposed licensing of original software and content. No original station observations or model checkpoints are included.
+Independent processing included quality filtering, geographic and temporal partitioning, profile calibration, spatial reconstruction and aggregation of errors. Météo-France has not endorsed this work. Keep this credit and the revision dates with redistributed results and figures. The source terms remain separate from the licensing of original software and content. No original station observations or model checkpoints are included.

@@ -12,9 +12,11 @@ Fourier encodes 43 nominal station slots into 16 signed bytes. Lloyd encodes dev
 
 ## Try it locally
 
-From the checkout, use Python 3.13 and NumPy 2. With NumPy installed, the demo and checks run offline.
+Use Python 3.13 and NumPy 2. With NumPy installed, the demo and checks run offline.
 
 ```sh
+git clone https://github.com/SBrouck/progressive-spatial-compression.git
+cd progressive-spatial-compression
 python -m venv .venv
 . .venv/bin/activate
 python -m pip install .
@@ -23,7 +25,7 @@ python -m tools.verify
 python -m unittest discover -s tests -v
 ```
 
-The [demo](demo.py) generates synthetic stations and temperatures. The [installed scales](results/profiles.json) were fitted in 2016. Encode once, then supply the query at the receiver.
+The [demo](demo.py) generates synthetic stations and temperatures. The [installed scales](results/profiles.json) were fitted on 2016 observations. Encode once, then supply the query at the receiver.
 
 ```python
 import json
@@ -76,4 +78,8 @@ Each nonempty 60 km cell × UTC week gets equal weight. All values are in °C. D
 
 [Prefix curves, learned functions and CPU costs](docs/evidence.md) · [Protocol and limitations](docs/reproduction.md) · [Aggregate checks](tools/verify.py) · [Source and rights review](docs/rights.md)
 
-Source data from Météo-France, [hourly climatological observations](https://www.data.gouv.fr/datasets/donnees-climatologiques-de-base-horaires), archive updates 24–25 June 2026, Open Licence 2.0. Independent analysis of simultaneous interpolation. No station records or checkpoints are distributed. See [data credit](docs/attribution.md) and [proposed licenses](docs/proposals/README.md). No project license has been granted.
+Source data from Météo-France, [hourly climatological observations](https://www.data.gouv.fr/datasets/donnees-climatologiques-de-base-horaires), archive updates 24–25 June 2026, Open Licence 2.0. Independent analysis of simultaneous interpolation. No station records or checkpoints are distributed. See [data attribution](docs/attribution.md).
+
+## License and citation
+
+[Apache-2.0](LICENSE) covers original code and configuration. [CC BY 4.0](docs/CC-BY-4.0.txt) covers original text and figures. See [license scope](docs/licensing.md) and [citation](CITATION.cff).

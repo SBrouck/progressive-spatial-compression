@@ -1,0 +1,12 @@
+Progressive Spatial Compression
+Copyright 2026 Sacha Brouck
+https://github.com/SBrouck/progressive-spatial-compression
+
+Original software, tests, scripts and configuration are licensed under
+the Apache License, Version 2.0. Original documentation and illustrations
+are licensed under CC BY 4.0. See docs/licensing.md for the scope.
+
+Data source: Météo-France, Données climatologiques de base horaires,
+archive revisions of 24 and 25 June 2026 UTC, Open Licence 2.0.
+https://www.data.gouv.fr/datasets/donnees-climatologiques-de-base-horaires
+See docs/attribution.md and results/sources.json for provenance.

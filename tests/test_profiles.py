@@ -1,4 +1,4 @@
-"""Public packet contracts, including both RC1 cross-decoding failures."""
+"""Public packet contracts, including both directions of cross-decoding."""
 
 import unittest
 
