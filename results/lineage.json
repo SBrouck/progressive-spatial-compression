@@ -1,0 +1,236 @@
+{
+  "geometry": {
+    "distances": [
+      "lab5/spatial.py",
+      7,
+      "39dba04e18b21fee7dc8fe6ff4fbb3666d41dfd475c04d94a1cfea8a6ad09db1"
+    ],
+    "order": [
+      "lab5/spatial.py",
+      11,
+      "3fe00a64fcf6397b444c12a30fdf9b01dce1118144baad10f32f43d606012a7b"
+    ],
+    "lapse": [
+      "lab5/spatial.py",
+      25,
+      "973fea87b6e86c38f3036e4cdab816011fe57ac4518455b47e626ecb73845c47"
+    ],
+    "raw": [
+      "lab5/spatial.py",
+      35,
+      "a0bc75081df570cf2c5e3587cb88d4917844bbcfda4c37abe1bf82983c8f2936"
+    ],
+    "features": [
+      "lab5/spatial.py",
+      51,
+      "95a04299da342b12c7d8647f79fbb195ad31551dc63e3bfb96bfadad565b3d26"
+    ],
+    "affine": [
+      "lab7/operators.py",
+      12,
+      "8d66652dbabfb90172d42ae9b786b4172714e6beba65496f136b66854f49e2e5"
+    ],
+    "dictionary": [
+      "lab7/operators.py",
+      16,
+      "e07b7dd8c778edbaef482604ca349fa14ba86394b367fe5d9d70836505f765b5"
+    ],
+    "construct": [
+      "lab7/operators.py",
+      22,
+      "391be9ebe91e5fe5cf6a8ad7ae2bccc258e6daf003f2599ed208e8b1a78e3b7c"
+    ],
+    "decoder": [
+      "lab7/operators.py",
+      44,
+      "9fb3b6a4e30aa0b9d0fe5fb0e983c194576a5e0be3bf9da300152ccc04cc57fa"
+    ],
+    "inside": [
+      "lab7/operators.py",
+      51,
+      "6ccc3f95b6e3cd093c1e0200a74762b0b640765f4feb6c614743ca65bde4bb2a"
+    ],
+    "krige": [
+      "lab7/operators.py",
+      72,
+      "f093098e2fa5e817f0b61ca39cc402a59d6e2f573d17d36bf688309ca3b06431"
+    ],
+    "geography": [
+      "lab7/operators.py",
+      79,
+      "57c0b6215ef4061331e9cf1944e7d069343fe6ef15cfec95f71ebb1fefb20cbb"
+    ],
+    "project": [
+      "lab9/field.py",
+      59,
+      "2d873ca63589c20887f53bce0e6ee77de4a170d291367d6679a1b1a02711ab55"
+    ],
+    "prepare": [
+      "lab7/systems.py",
+      36,
+      "918a09bec46ad8495b0d46e17a6cb642cfe8418ae2dae9d355b9afc93089c0fc"
+    ],
+    "query": [
+      "lab7/systems.py",
+      47,
+      "fd4937ed71ee48b1b36bf959b628acea3b771c594a7ce0741280939baabf9563"
+    ]
+  },
+  "selection": {
+    "selection": [
+      "lab7/run.py",
+      13,
+      "a1c4b1c7c0ed26a6caa42d74675191ec2bbea0dd40304f04533c4fd2df7cf136"
+    ],
+    "common": [
+      "lab7/run.py",
+      18,
+      "c2ac71ff23004ac6bf1164aa3a99d745955801ff95643182d4a83f313c6f9ec9"
+    ],
+    "orders": [
+      "lab8/base.py",
+      21,
+      "ebc3a05eb9b9250fbd031268ee46ca4fd36d2a9df440bd1e406c79bca111f6b4"
+    ]
+  },
+  "codecs": {
+    "ticks": [
+      "lab8/base.py",
+      53,
+      "89db8b29e5aa964158aa9e09bd7aaac84551a745294a883b71fa623e9f70ac8c"
+    ],
+    "pack_int": [
+      "lab8/base.py",
+      60,
+      "4016aa5c1344065299f3e5c3f10ef88dbcc07e27b64d479562aa4512b302c80d"
+    ],
+    "unpack_int": [
+      "lab8/base.py",
+      81,
+      "69d9914f88aff0c32dd4d27db55cf4e784633a4c58eacc3b1ab0b0c1cec059d4"
+    ],
+    "layout": [
+      "lab8/base.py",
+      103,
+      "8e95b186a4973420da016e582e8836bda460029a1593be8406495eed89cc070b"
+    ],
+    "encode": [
+      "lab8/base.py",
+      111,
+      "06d0ef89c6eb17fa47b0013376c69c30136d6ff12abc8fc7d5e2f6f9b6082b69"
+    ],
+    "decode": [
+      "lab8/base.py",
+      125,
+      "67de24a92c64e0ce52987b06fc79a07882391e8433bda63419c53d15eddf895c"
+    ],
+    "center": [
+      "lab9/raw.py",
+      18,
+      "63022e887f8350630b3db5b2b6addd8281391f59023c8d1da615c8441fc392f1"
+    ],
+    "packet": [
+      "lab9/raw.py",
+      56,
+      "3e1d5c3277369fb985957d780fce999d024544a24134a03835b99816b2970135"
+    ],
+    "unpack": [
+      "lab9/raw.py",
+      87,
+      "63d239881fa0acedb9fe11b397b7742ecdf0f5dc7cd8691cbbbd9374c7201ce2"
+    ],
+    "Direct": [
+      "lab10/codec.py",
+      5,
+      "1c525069bad880383b0fd9a26111b2fba55d0b8cd31bedda13e3fb52d216bd8d"
+    ],
+    "segments": [
+      "lab10/rehearse.py",
+      13,
+      "9ce5dca0336e46b14e08adff766767fad9fc572c58647ec01b538ea51ad4c4eb"
+    ],
+    "restore": [
+      "lab10/rehearse.py",
+      22,
+      "3da3cca4e45e6691212e188f75e2343b864556bf91e47f1eec954dfd0e7cd1d5"
+    ]
+  },
+  "metrics": {
+    "cells": [
+      "lab10/stats.py",
+      6,
+      "ab681d1ca525be3533c58e2d6e813def3a1be8d32260889308ad19dc9d2155d8"
+    ],
+    "uncertainty": [
+      "lab10/stats.py",
+      21,
+      "b535c804cddc1b887c081dd9a9480b22babf7a09100640bf809777d55ae4e430"
+    ],
+    "distribution": [
+      "lab10/stats.py",
+      56,
+      "08bf8b9ef64cb4d064026b5124618b96dd2cfbda5f59fee93b21ed0ff77f6fdc"
+    ],
+    "score": [
+      "lab10/stats.py",
+      62,
+      "1b7b8baf1535c43f14efb9e9f060e86b8d71a56f15839a73b46e4534e6d80d49"
+    ]
+  },
+  "neural": {
+    "Field": [
+      "lab8/prototype.py",
+      6,
+      "af4c3df0e0b4352bd9e21657222bd9527579b204dab7a7d5070cde91d9a9acbb"
+    ],
+    "check": [
+      "lab8/prototype.py",
+      34,
+      "72289774db2170df3297b236489327f52f9be57907f4d077bc79c0bc2e7f136d"
+    ]
+  },
+  "batch": {
+    "groups": [
+      "lab6/model.py",
+      16,
+      "ce905e01e554696a83a9dbca96c1771b5c70fea1048295e0c66c7ea0e4a7ff62"
+    ],
+    "codes": [
+      "lab9/eval.py",
+      15,
+      "41c47aec0219373596c07ac2a387663d00a5bec0130264a9c06382cd42e53a36"
+    ],
+    "maps": [
+      "lab9/eval.py",
+      30,
+      "1fe4b4cb6c396a99b0ec8fb4e4049f80e07dc2ee00bc661243ff3a0bbb98bbdd"
+    ],
+    "reconstruct": [
+      "lab9/eval.py",
+      35,
+      "b0c4cedc438fc5fb207d0f042a9673cf73b9f9414142160e75436fbde3eb7fc0"
+    ],
+    "predict": [
+      "lab9/raw.py",
+      114,
+      "ca5403d4f42732ed9ae22eff60e0ba8600ff967981e4668cd9afd0f445fd014e"
+    ]
+  },
+  "timing": {
+    "LRU": [
+      "lab7/systems.py",
+      14,
+      "50c8f536747b41260303ed9ca20d43cbdb3c7fb40ed72eab3782242cf9e61701"
+    ],
+    "pct": [
+      "lab10/timing.py",
+      12,
+      "cc9d59144b42d5f729fc3cc97987c50926ca3a9977b783e93b5c4948fd4f3ff1"
+    ],
+    "stages": [
+      "lab10/timing.py",
+      16,
+      "d712eaddfee8ae576916211a799e2006819c9af06e61b4195e92fc7199760bb9"
+    ]
+  }
+}

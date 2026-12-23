@@ -1,0 +1,62 @@
+[
+  {
+    "url": "https://meteofrance.s3.sbg.io.cloud.ovh.net/data/synchro_ftp/BASE/HOR/H_44_2010-2019.csv.gz",
+    "bytes": 32821529,
+    "modified": "thu, 25 jun 2026 00:18:34 gmt",
+    "sha256": "0846ca15e088fa547702bbac4e382d72e4378c9f7adb1fa41ee343ffb4cacea2"
+  },
+  {
+    "url": "https://meteofrance.s3.sbg.io.cloud.ovh.net/data/synchro_ftp/BASE/HOR/H_22_2010-2019.csv.gz",
+    "bytes": 53524074,
+    "modified": "wed, 24 jun 2026 22:10:07 gmt",
+    "sha256": "ccfb42aa9c3a1d97743bff9f820264955df5b503fc88f95acd5de20131173227"
+  },
+  {
+    "url": "https://meteofrance.s3.sbg.io.cloud.ovh.net/data/synchro_ftp/BASE/HOR/H_29_2010-2019.csv.gz",
+    "bytes": 85493605,
+    "modified": "wed, 24 jun 2026 22:53:30 gmt",
+    "sha256": "fdfafaf005835a39040dc081f17c0d887babfdb04baf8a13edd2470005ed1422"
+  },
+  {
+    "url": "https://meteofrance.s3.sbg.io.cloud.ovh.net/data/synchro_ftp/BASE/HOR/H_35_2010-2019.csv.gz",
+    "bytes": 39171571,
+    "modified": "wed, 24 jun 2026 23:25:02 gmt",
+    "sha256": "4629076049743302e88839f444cc9018b3ae481b0b8919da7fb3444cc81ac842"
+  },
+  {
+    "url": "https://meteofrance.s3.sbg.io.cloud.ovh.net/data/synchro_ftp/BASE/HOR/H_56_2010-2019.csv.gz",
+    "bytes": 55293259,
+    "modified": "thu, 25 jun 2026 03:01:35 gmt",
+    "sha256": "cdbefde1719f2db1e1e831babf4b5e3061e84eab915e176e5397fed7fe3ba6e3"
+  },
+  {
+    "url": "https://meteofrance.s3.sbg.io.cloud.ovh.net/data/synchro_ftp/BASE/HOR/H_53_2010-2019.csv.gz",
+    "bytes": 24671989,
+    "modified": "thu, 25 jun 2026 02:13:53 gmt",
+    "sha256": "a44fd568497fad952ae1ef6c9c596fe8afa64a3512627521b9090e00d8a5e4b0"
+  },
+  {
+    "url": "https://meteofrance.s3.sbg.io.cloud.ovh.net/data/synchro_ftp/BASE/HOR/H_50_2010-2019.csv.gz",
+    "bytes": 42475497,
+    "modified": "thu, 25 jun 2026 01:36:07 gmt",
+    "sha256": "8e085eefe51e3b306f66d80acfff4a36041749bc64b230c981821b9a8927f846"
+  },
+  {
+    "url": "https://meteofrance.s3.sbg.io.cloud.ovh.net/data/synchro_ftp/BASE/HOR/H_49_2010-2019.csv.gz",
+    "bytes": 34235800,
+    "modified": "thu, 25 jun 2026 01:18:43 gmt",
+    "sha256": "3ed6cef04397c6f86d65d381db853a5e1a28193bd0fa9ce4ab9798760ca369fe"
+  },
+  {
+    "url": "https://meteofrance.s3.sbg.io.cloud.ovh.net/data/synchro_ftp/BASE/HOR/H_85_2010-2019.csv.gz",
+    "bytes": 49761704,
+    "modified": "thu, 25 jun 2026 08:27:32 gmt",
+    "sha256": "96546d3c7dddc29b4eba7a9fc3276a0db8ab180b8f631fdfb63e608c7929230a"
+  },
+  {
+    "url": "https://meteofrance.s3.sbg.io.cloud.ovh.net/data/synchro_ftp/BASE/HOR/H_61_2010-2019.csv.gz",
+    "bytes": 36976280,
+    "modified": "thu, 25 jun 2026 03:58:10 gmt",
+    "sha256": "a965f5c4911f9442219eab910c4f5b95a6d5faf7dda1f28fae820c1b85780d7e"
+  }
+]

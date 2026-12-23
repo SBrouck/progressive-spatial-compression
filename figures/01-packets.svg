@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="720pt" height="338.4pt" viewBox="0 0 720 338.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 338.4
+L 720 338.4
+L 720 0
+L 0 0
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 28.8 125.27568
+L 84 125.27568
+L 84 96.85008
+L 28.8 96.85008
+z
+" clip-path="url(#pf4c7c1b004)" style="fill: #edf2f7; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 84 125.27568
+L 249.6 125.27568
+L 249.6 96.85008
+L 84 96.85008
+z
+" clip-path="url(#pf4c7c1b004)" style="fill: #edf2f7; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 249.6 125.27568
+L 691.2 125.27568
+L 691.2 96.85008
+L 249.6 96.85008
+z
+" clip-path="url(#pf4c7c1b004)" style="fill: #1254a3; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 28.8 229.02912
+L 84 229.02912
+L 84 200.60352
+L 28.8 200.60352
+z
+" clip-path="url(#pf4c7c1b004)" style="fill: #edf2f7; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 84 229.02912
+L 222 229.02912
+L 222 200.60352
+L 84 200.60352
+z
+" clip-path="url(#pf4c7c1b004)" style="fill: #edf2f7; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 222 229.02912
+L 277.2 229.02912
+L 277.2 200.60352
+L 222 200.60352
+z
+" clip-path="url(#pf4c7c1b004)" style="fill: #fbe4bf; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 277.2 229.02912
+L 691.2 229.02912
+L 691.2 200.60352
+L 277.2 200.60352
+z
+" clip-path="url(#pf4c7c1b004)" style="fill: #a54309; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 12px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start" x="28.8" y="58.47552" transform="rotate(-0 28.8 58.47552)">Both ends know the station order, geometry and codec profile. The encoder has no query.</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 14px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1254a3" x="28.8" y="86.90112" transform="rotate(-0 28.8 86.90112)">43 slots   |   Fourier projection   |   16 signed coefficients</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 12px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="56.4" y="114.168349" transform="rotate(-0 56.4 114.168349)">ID  2</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 12px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="166.8" y="114.168349" transform="rotate(-0 166.8 114.168349)">Mask  6</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 12px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="470.4" y="114.168232" transform="rotate(-0 470.4 114.168232)">16 × 8 bits  =  16 bytes</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 12px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start" x="28.8" y="143.75232" transform="rotate(-0 28.8 143.75232)">Shared scales  ·  9, 12, 16 or 24 bytes  ·  Decode with a triangular solve</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 14px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #a54309" x="28.8" y="190.65456" transform="rotate(-0 28.8 190.65456)">40 slots   |   Rounded mean   |   40 Lloyd deviation codes</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 12px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="56.4" y="217.921789" transform="rotate(-0 56.4 217.921789)">ID  2</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 12px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="153" y="217.921789" transform="rotate(-0 153 217.921789)">Mask  5</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 12px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="249.6" y="217.921789" transform="rotate(-0 249.6 217.921789)">Ref  2</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 12px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="484.2" y="217.921672" transform="rotate(-0 484.2 217.921672)">40 × 3 bits  =  15 bytes</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 12px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start" x="28.8" y="247.50576" transform="rotate(-0 28.8 247.50576)">Shared levels  ·  Reference in tenths of a degree  ·  Decode with residual kriging</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 14px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start" x="28.8" y="289.291392" transform="rotate(-0 28.8 289.291392)">After transmission, the query arrives</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 12px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start" x="28.8" y="315.158688" transform="rotate(-0 28.8 315.158688)">The receiver reuses the message to estimate temperature (°C) at each new location and elevation.</text>
+   </g>
+  </g>
+  <g id="text_15">
+   <text style="font-size: 18px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start" x="28.8" y="24.48" transform="rotate(-0 28.8 24.48)">Two ways to spend 24 bytes</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pf4c7c1b004">
+   <rect x="28.8" y="45.684" width="662.4" height="284.256"/>
+  </clipPath>
+ </defs>
+</svg>

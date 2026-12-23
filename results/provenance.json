@@ -1,0 +1,23 @@
+{
+  "science": "1cb0d77752348b7b106ecde9c8e7e5136c0a14d1",
+  "snapshot": "a7479078334fd12d0d19de7383181f188a392433",
+  "sha256": {
+    "reports/2026-12-22h/front.json": "a27833b2c52968f00704642b3a19975cbeda889256781a160c8548c9aa0f346b",
+    "reports/2026-12-22i/geometry.json": "226da2922c8788dacc30c62a1dc0f83967018666de3bb0feaa351b59f460e7ba",
+    "reports/2026-12-22i/maps.html": "9dddeb6393440b18dd92a8ac94437c8aac55189b108b8252127499e603aa4e20",
+    "reports/2026-12-22j/physical.json": "0521c9b20a00fefbec7f20471e7a1c4d3929d45a888ce57d15496905fb1e9688",
+    "reports/2026-12-22j/streams.json": "a53c286837d9c89c2b3b726f6764a00b2c1f0b040321470e15d6197a3d8621ee",
+    "reports/2026-12-22j/profiles.json": "e5cad577842e4a5f639aa0e4f46fab8c0fac84cd4441c1e0a53e06bf52bbc786",
+    "reports/2026-12-22j/costs.json": "b7ecb886be2dcf29327c5beecce410ed3344b36816cfba9095e84f1e0d4434a9",
+    "reports/2026-12-22j/paired.json": "f2809616dd168b27b18de5fccf3570fc159bde47058badd39f0cc1d0978e253d",
+    "reports/2026-12-22j/manifest.json": "59f371759f8aa650747dce282e9b3255e6a10b4c51868b2b62240a5cb2693a13",
+    "reports/2026-12-22j/protocol.md": "26f9ce38476b581018bb4440a00f0a36448c2f58c44c5087fc7d3457f5c6d14b",
+    "reports/2026-12-23a/sources.json": "3c3961f6d506fbf70a6e4bf6328147feea5ffb391584fa6b92973c0ca88a6329",
+    "reports/2026-12-23b/aggregates/P.json": "e60043171e3ae5472a95f62863a2b86f03f4e5d59a5bdd72b29bc7d94d7e8e34",
+    "reports/2026-12-23b/aggregates/P.npz": "4615955da3fd052c92a2484da23525f6cec90b4dd1da4a182f413bc0239e325a",
+    "reports/2026-12-23b/aggregates/T.json": "39da92f8a5db83ca8bc88908384ebced0e5a8ffca7723ee543f3333d9881eed2",
+    "reports/2026-12-23b/aggregates/T.npz": "e91547ac05706780c1432a140440570164a1f6ca72ba8d94fb0664dce474f3ee",
+    "reports/2026-12-23b/aggregates/G.json": "d19ce50aec92bf081a620ceec99ddd75f85a01f230fbb9a8c055a32a977e623b",
+    "reports/2026-12-23b/aggregates/G.npz": "1075fb3e394a41828a7d73b2b680ca3b63edaff5ce502840bd5391bf80566456"
+  }
+}

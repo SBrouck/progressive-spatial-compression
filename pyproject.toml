@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "progressive-spatial-compression"
+version = "0.1.0rc1"
+description = "Query-independent spatial reconstruction at fixed message budgets"
+requires-python = ">=3.11"
+dependencies = ["numpy>=2,<3"]
+
+[project.optional-dependencies]
+neural = ["torch>=2.5"]
+figures = ["matplotlib>=3.9"]
+dev = ["ruff==0.17.8", "PyYAML>=6", "jsonschema>=4"]
+
+[tool.setuptools]
+packages = ["spatial"]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 96
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I"]
+[tool.ruff.lint.per-file-ignores]
+"spatial/*.py" = ["E741"]
+"spatial/timing.py" = ["F841"]

@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite this software and acknowledge Météo-France for the underlying data."
+title: "When Should We Transmit Observations Instead of Representations?"
+type: software
+authors:
+  - family-names: Brouck
+    given-names: Sacha
+version: "0.1.0rc1"
+keywords:
+  - spatial reconstruction
+  - progressive compression
+  - sensor networks
