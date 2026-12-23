@@ -19,3 +19,11 @@ Keep this attribution with redistributed tables and figures. Cell-week loss matr
 No dependency source, binaries, icons or font files are vendored. The [environment snapshot](../requirements.txt) lists build, runtime, test and figure packages. NumPy is BSD-based with additional notices. Optional PyTorch includes BSD, Apache, LLVM exception and other bundled terms. Matplotlib has its own PSF-derived license. Ruff, PyYAML and jsonschema use MIT terms. Inspect the distribution metadata and bundled notices for the exact wheels before packaging any runtime. [NumPy notices](https://numpy.org/doc/stable/license.html) · [PyTorch notices](https://github.com/pytorch/pytorch/blob/main/LICENSE) · [Matplotlib license](https://matplotlib.org/stable/project/license.html) · [Ruff](https://github.com/astral-sh/ruff/blob/main/LICENSE).
 
 SVG uses text with Arial, Helvetica and sans-serif fallbacks. PDF uses standard viewer fonts. No font program is embedded. The diagrams were drawn in code. The [writing](https://github.com/zlab-princeton-internal/writing-guide) and [figure](https://github.com/zlab-princeton-internal/figure-guide) guides informed presentation. No guide assets are reproduced. This inventory supports a release decision and is not legal advice.
+
+For the pinned development environment the remaining dependency metadata groups as follows. This is a notice inventory, not a substitute for the license text shipped with each distribution.
+
+| Terms or family | Packages |
+|:---|:---|
+| BSD family | contourpy, cycler, filelock, fsspec, Jinja2, kiwisolver, MarkupSafe, mpmath, networkx, python-dateutil, sympy, threadpoolctl |
+| MIT | attrs, fonttools, jsonschema-specifications, pyparsing, referencing, rpds-py, setuptools |
+| Other | packaging (Apache-2.0 or BSD-2-Clause), Pillow (MIT-CMU), typing-extensions (PSF-2.0), tzdata (Apache-2.0) |

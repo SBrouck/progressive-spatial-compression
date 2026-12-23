@@ -214,7 +214,7 @@ def learned():
         a.axis("off")
         a.set_title(f"f{j + 1}", y=-0.3, fontsize=11)
     cb = f.add_axes([0.07, 0.36, 0.33, 0.029])
-    mpl.colorbar.ColorbarBase(
+    bar = mpl.colorbar.ColorbarBase(
         cb,
         cmap="RdBu_r",
         norm=mpl.colors.Normalize(-3, 3),
@@ -222,6 +222,7 @@ def learned():
         extend="both",
         ticks=[-3, 0, 3],
     )
+    bar.solids.set_rasterized(False)
     f.text(0.04, 0.224, "Effective rank of 12 columns", size=13)
     r = list(field["rank"].values())
     f.text(0.04, 0.155, f"{min(r):.2f} to {max(r):.2f} across five seeds", color=purple)
